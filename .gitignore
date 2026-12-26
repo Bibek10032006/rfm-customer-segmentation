@@ -1,0 +1,8 @@
+data/Online Retail.xlsx
+data/online_retail.csv
+data/rfm_table.csv
+data/rfm_segments.csv
+data/rfm_clusters.csv
+__pycache__/
+.ipynb_checkpoints/
+.venv/
