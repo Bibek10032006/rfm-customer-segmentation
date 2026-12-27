@@ -40,6 +40,13 @@ UCI Online Retail dataset: 541,909 transactions from a UK online gift retailer (
 - Revenue is not profit, because margins are not in the data.
 - The clusters overlap at their edges (silhouette score about 0.34), so customers form a continuum, not clearly separate groups.
 - Segment actions are hypotheses and would need A/B testing.
-
+## How to run the app
+```bash
+git clone https://github.com/Bibek10032006/rfm-customer-segmentation.git
+cd rfm-customer-segmentation
+pip install -r requirements.txt
+python -m streamlit run app.py
+```
+The app reads `data/rfm_final.csv`, which is included in the repository. Running the notebook (`rfm_analysis.ipynb`) from scratch also needs the raw dataset from the UCI link above, plus scikit-learn, matplotlib and openpyxl.
 ## Tech
 Python, pandas, NumPy, scikit-learn, matplotlib.
