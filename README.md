@@ -1,5 +1,5 @@
 # Customer Segmentation with RFM Analysis and K-Means
-
+**[Live demo: try the app](https://bibek10032006-rfm-customer-segmentation-app-lxon4d.streamlit.app)**
 About 24% of identified customers generate 67% of revenue, while the 31% of customers who have gone quiet bring in only 7%. Retention effort should go to the top segments first.
 
 ## Dataset
